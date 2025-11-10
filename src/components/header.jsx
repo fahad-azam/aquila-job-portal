@@ -33,7 +33,9 @@ const Header = () => {
     <>
       <nav className="py-4 flex justify-between items-center">
         <Link to="/">
-          <img src="/logo.png" className="h-20" alt="Hirrd Logo" />
+                   <div className="logo">
+            <a href="/">Aquila<span>Consultants</span></a>
+          </div>
         </Link>
 
         <div className="flex gap-8">
@@ -78,7 +80,7 @@ const Header = () => {
 
       {showSignIn && (
         <div
-          className="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50"
+          className="fixed inset-0 flex items-center justify-center bg-teal-600 bg-opacity-50"
           onClick={handleOverlayClick}
         >
           <SignIn
